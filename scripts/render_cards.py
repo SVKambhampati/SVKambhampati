@@ -14,7 +14,9 @@ sandbox with no JavaScript, no external fonts and no network.
 """
 import json
 import math
+import hashlib
 import os
+import re
 import textwrap
 import urllib.request
 from collections import OrderedDict
@@ -354,7 +356,11 @@ def main():
         out[f"project-{slug}.svg"] = project(i, name, tag, blurb, 0.1 + ((i - 1) % 2) * 0.15)
     for fn, content in out.items():
         (CARDS / fn).write_text(content)
-    print(f"wrote {len(out)} cards → {CARDS.relative_to(ROOT)}/")
+    # Browsers cache README images hard; a content hash in the URL makes them refetch only when a card changes.
+    readme = ROOT / "README.md"
+    ver = hashlib.sha1("".join(out[k] for k in sorted(out)).encode()).hexdigest()[:8]
+    readme.write_text(re.sub(r'(cards/[\w.-]+\.svg)(\?v=\w+)?', rf"\1?v={ver}", readme.read_text()))
+    print(f"wrote {len(out)} cards → {CARDS.relative_to(ROOT)}/ (v={ver})")
 
 
 if __name__ == "__main__":
