@@ -1,18 +1,18 @@
-<a href="https://shreyasvk.com"><img src="https://svkambhampati.github.io/SVKambhampati/cards/hero.svg?v=9eb5807d" width="880" alt="Shreyas Kambhampati — Computer Science & AI student at Northeastern University."/></a>
+<a href="https://shreyasvk.com"><img src="https://svkambhampati.github.io/SVKambhampati/cards/hero.svg?v=58545b5b" width="880" alt="Shreyas Kambhampati — Computer Science & AI student at Northeastern University."/></a>
 
-<img src="https://svkambhampati.github.io/SVKambhampati/cards/stats.svg?v=9eb5807d" width="880" alt="Contribution stats for the last 12 months"/>
+<img src="https://svkambhampati.github.io/SVKambhampati/cards/stats.svg?v=58545b5b" width="880" alt="Contribution stats for the last 12 months"/>
 
-<a href="https://shreyasvk.com"><img src="https://svkambhampati.github.io/SVKambhampati/cards/experience.svg?v=9eb5807d" width="880" alt="Experience"/></a>
+<a href="https://shreyasvk.com"><img src="https://svkambhampati.github.io/SVKambhampati/cards/experience.svg?v=58545b5b" width="880" alt="Experience"/></a>
 
 <p>
-  <a href="https://github.com/garvnn/probe"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-probe.svg?v=9eb5807d" width="49.2%" alt="Probe"/></a>
-  <a href="https://github.com/SVKambhampati/CloudDeploy"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-clouddeploy.svg?v=9eb5807d" width="49.2%" alt="CloudDeploy"/></a>
-  <a href="https://sentimentsignal.vercel.app"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-sentimentsignal.svg?v=9eb5807d" width="49.2%" alt="SentimentSignal"/></a>
-  <a href="https://github.com/SVKambhampati/sleeve"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-sleeve.svg?v=9eb5807d" width="49.2%" alt="Sleeve"/></a>
+  <a href="https://github.com/garvnn/probe"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-probe.svg?v=58545b5b" width="49.2%" alt="Probe"/></a>
+  <a href="https://github.com/SVKambhampati/CloudDeploy"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-clouddeploy.svg?v=58545b5b" width="49.2%" alt="CloudDeploy"/></a>
+  <a href="https://sentimentsignal.vercel.app"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-sentimentsignal.svg?v=58545b5b" width="49.2%" alt="SentimentSignal"/></a>
+  <a href="https://github.com/SVKambhampati/sleeve"><img src="https://svkambhampati.github.io/SVKambhampati/cards/project-sleeve.svg?v=58545b5b" width="49.2%" alt="Sleeve"/></a>
 </p>
 
-<img src="https://svkambhampati.github.io/SVKambhampati/cards/activity.svg?v=9eb5807d" width="880" alt="Monthly contributions"/>
+<img src="https://svkambhampati.github.io/SVKambhampati/cards/activity.svg?v=58545b5b" width="880" alt="Monthly contributions"/>
 
-<img src="https://svkambhampati.github.io/SVKambhampati/cards/heatmap.svg?v=9eb5807d" width="880" alt="Contribution graph"/>
+<img src="https://svkambhampati.github.io/SVKambhampati/cards/heatmap.svg?v=58545b5b" width="880" alt="Contribution graph"/>
 
 <sub>Hand-rolled animated SVGs in the style of <a href="https://shreyasvk.com">shreyasvk.com</a>, redrawn daily from my contribution data by <a href=".github/workflows/cards.yml">a GitHub Action</a>.</sub>
